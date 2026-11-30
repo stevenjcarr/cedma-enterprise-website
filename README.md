@@ -121,3 +121,15 @@ The site follows the CEdMA Enterprise Brand Guidelines (v2.2).
 - Contact is by email only, at community@cedma-enterprise.org. The only postal address is the registered office on the Policies page.
 - There are no forms. Membership applications and partner enquiries go by email.
 - The Terms and Conditions and the Member Code of Conduct are legal text. Change them only when the approved wording changes.
+
+## Structured data
+
+Pages carry schema.org JSON-LD in the `<head>`. Every block points back to one organization record, `https://cedma-enterprise.org/#organization`, defined on the home page.
+
+- **Home:** the organization and the website.
+- **Calendar:** one `Event` per SIG session that has a confirmed title and registration link. When a session is added, changed, or moves to Past events, add, update, or remove its block. Placeholder sessions get no block.
+- **Conferences:** an `Event` for the next conference. Update it when the next conference changes.
+- **The board:** every director, non-executive director, and officer as a `Person`, with their role. Update it whenever the board changes.
+- **CTTM:** the credential and the program that leads to it.
+
+Check changes with Google's Rich Results Test and the Schema.org validator.
