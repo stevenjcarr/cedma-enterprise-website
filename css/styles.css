@@ -998,3 +998,4 @@ button.cta-link { font-size: 1rem; font-weight: 600; line-height: inherit; color
 /* FAQ: question headings a step smaller than section headings, so the list scans */
 .faq .policy h2 { font-size: clamp(1.625rem, 1.3rem + 1vw, 2rem); line-height: 1.2; }
 .faq .policy + .policy { margin-top: 48px; }
+.faq-pointer { margin: 24px 0 0; }
