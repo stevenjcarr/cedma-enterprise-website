@@ -102,7 +102,7 @@ Google Analytics runs through Google Tag Manager, and only after a visitor accep
 
 ## Brand
 
-The site follows the CEdMA Enterprise Brand Guidelines (v2.2).
+The site follows the CEdMA Enterprise Brand Guidelines (v2.5).
 
 - **Colors.** Deep Slate for the header, footer, and dark panels. Warm White for the page background. Aged Amber for every call to action. Sage, Signal Blue, and Warm Grey as secondary colors. No pure black or pure white.
 - **Type.** Cormorant Garamond for headings and the logotype, Albert Sans for body text and the interface, and DM Mono for dates, statistics, tags, and labels.
