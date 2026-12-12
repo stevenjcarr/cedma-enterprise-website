@@ -14,7 +14,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 | `404.html` | Not found page. Uses root-absolute paths so it works at any URL depth |
 | `css/styles.css` | All site styles. Brand colors, fonts, and spacing are variables at the top |
 | `css/fonts.css` | `@font-face` rules for the self-hosted brand fonts |
-| `js/main.js` | Mobile menu, calendar filter, agenda tabs, and the members ticker loop |
+| `js/main.js` | Mobile menu, calendar filter, register buttons that hide after an event, the members ticker loop, the footer year, and the development site banner. It also holds agenda tab code, which no page uses at the moment |
 | `js/consent.js` | Cookie consent banner. Loads Google Tag Manager only after a visitor accepts analytics |
 | `assets/fonts/` | Brand fonts as woff2 (Latin and Latin Extended subsets) |
 | `assets/logomark/` | Logomark in rgb, rgb-dark, black, and white, as SVG with PNG fallbacks |
@@ -22,7 +22,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 | `assets/board/` | Board headshots |
 | `assets/awards/` | Award winner photos |
 | `assets/events/` | Conference and venue photos |
-| `assets/speakers/` | Conference speaker photos, shown on the home page |
+| `assets/speakers/` | Conference speaker photos, kept for future agendas (not used on any page at the moment) |
 | `assets/partners/` | Partner logos, as supplied by each partner |
 | `assets/members/` | Member logos for the home page ticker |
 | `assets/share.png` | Social preview image used for LinkedIn and other link previews |
@@ -35,7 +35,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 |---|---|
 | `index.html` | Home |
 | `research.html` | Research (surveys, pulse, and newsletters) |
-| `events.html` | Conferences, including the agenda |
+| `events.html` | Conferences: the next two conferences, the venue, and past conferences |
 | `calendar.html` | Calendar of SIG meetings, workshops, and conferences |
 | `sigs.html` | Special Interest Groups and Leadership Challenge Groups |
 | `cttm.html` | CTTM certification |
@@ -48,6 +48,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 | `code-of-conduct.html` | Member Code of Conduct |
 | `terms.html` | Terms and Conditions |
 | `privacy.html` | Privacy Policy |
+| `faq.html` | Frequently asked questions, with FAQ structured data |
 
 ## Deploying
 
