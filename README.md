@@ -28,6 +28,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 | `assets/share.png` | Social preview image used for LinkedIn and other link previews |
 | `assets/favicon*`, `apple-touch-icon.png` | Browser and device icons |
 | `robots.txt`, `sitemap.xml` | Search engine files |
+| `.well-known/security.txt` | Tells security researchers to report problems to support@cedma-enterprise.org. Its `Expires` date must be renewed before 12 December 2027 |
 
 ## Pages
 
@@ -57,6 +58,7 @@ Copy the whole folder to the web root. The server should:
 - serve `404.html` for missing pages (in nginx, `error_page 404 /404.html;`)
 - serve `.woff2` files as `font/woff2`
 - send `X-Robots-Tag: noindex` on any test or staging copy, because `robots.txt` allows indexing
+- serve `/.well-known/security.txt` as `text/plain` (some nginx configs block every path that starts with a dot, so allow `/.well-known/`)
 
 Redirects from the old site's URLs are handled in the nginx config, not here.
 
@@ -119,7 +121,7 @@ The site follows the CEdMA Enterprise Brand Guidelines (v2.5).
 ## Content rules
 
 - No prices anywhere on the site.
-- Contact is by email only, at community@cedma-enterprise.org. The only postal address is the registered office on the Policies page.
+- Contact is by email only. Members and everyone else use community@cedma-enterprise.org, partners use partner@cedma-enterprise.org, and technical problems with the website (broken links, accessibility, security reports) go to support@cedma-enterprise.org. The only postal address is the registered office on the Policies page.
 - There are no forms. Membership applications and partner enquiries go by email.
 - The Terms and Conditions and the Member Code of Conduct are legal text. Change them only when the approved wording changes.
 
