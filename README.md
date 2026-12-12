@@ -64,7 +64,7 @@ Redirects from the old site's URLs are handled in the nginx config, not here.
 
 ## Common updates
 
-**Adding or changing a calendar entry.** Edit the lists in `calendar.html`. Each row has a `data-kind` of `sig`, `workshop`, or `conference`, which the filter buttons use. Move past events from the upcoming list to the past list.
+**Adding or changing a calendar entry.** Edit the lists in `calendar.html`. Each row has a `data-kind` of `sig`, `workshop`, or `conference`, which the filter buttons use. Give each Register button `data-register` and a `data-ends` time in UTC (for example `data-ends="2027-02-10T17:00:00Z"`, the end of the session), and it hides itself once that time has passed. Move past events from the upcoming list to the past list.
 
 **Changing conference dates or venue.** Update `events.html`, the calendar, and the home page. `events.html` also has structured data (the `application/ld+json` script in the head) listing each conference's dates and venue, which needs to match.
 
