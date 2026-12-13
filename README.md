@@ -26,6 +26,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 | `assets/partners/` | Partner logos, as supplied by each partner |
 | `assets/members/` | Member logos for the home page ticker |
 | `assets/share.png` | Social preview image used for LinkedIn and other link previews |
+| `assets/events/conference-16x9.png`, `conference-4x3.png`, `conference-1x1.png` | Conference images in the three aspect ratios Google asks for, listed in the Event structured data on events.html (logo on the brand background, no text, so they can be reused for each conference) |
 | `assets/favicon*`, `apple-touch-icon.png` | Browser and device icons |
 | `robots.txt`, `sitemap.xml` | Search engine files |
 | `.well-known/security.txt` | Tells security researchers to report problems to support@cedma-enterprise.org. Its `Expires` date must be renewed before 12 December 2027 |
