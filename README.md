@@ -130,8 +130,8 @@ The site follows the CEdMA Enterprise Brand Guidelines (v2.5).
 Pages carry schema.org JSON-LD in the `<head>`. Every block points back to one organization record, `https://cedma-enterprise.org/#organization`, defined on the home page.
 
 - **Home:** the organization and the website.
-- **Calendar:** one `Event` per SIG session that has a confirmed title and registration link. When a session is added, changed, or moves to Past events, add, update, or remove its block. Placeholder sessions get no block.
-- **Conferences:** an `Event` for the next conference. Update it when the next conference changes.
+- **Calendar:** one `Event` per SIG session that has a confirmed title and registration link. Its `offers` block needs a `validFrom` date, the day registration opened (Google flags it if missing). When a session is added, changed, or moves to Past events, add, update, or remove its block. Placeholder sessions get no block.
+- **Conferences:** an `Event` for the next conference. Its `offers` block also needs a `validFrom` date. Update it when the next conference changes.
 - **The board:** every director, non-executive director, and officer as a `Person`, with their role. Update it whenever the board changes.
 - **CTTM:** the credential and the program that leads to it.
 
