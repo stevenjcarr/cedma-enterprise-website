@@ -1012,3 +1012,34 @@ button.cta-link { font-size: 1rem; font-weight: 600; line-height: inherit; color
 .faq .policy h2 { font-size: clamp(1.625rem, 1.3rem + 1vw, 2rem); line-height: 1.2; }
 .faq .policy + .policy { margin-top: 48px; }
 .faq-pointer { margin: 24px 0 0; }
+
+/* ---------- Added: Workforce Development Program page ---------- */
+.wfd-stats { padding-block: clamp(40px, 5vw, 64px); }
+.wfd-stats__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
+.wfd-stat { display: flex; flex-direction: column; gap: 10px; padding-left: 24px; border-left: 2px solid var(--aged-amber); }
+.wfd-stat__num { font-size: clamp(2rem, 3vw, 2.5rem); font-weight: 500; line-height: 1; color: var(--amber-light); }
+.wfd-stat__text { font-size: 1.0625rem; line-height: 1.55; color: var(--warm-white); }
+@media (max-width: 860px) { .wfd-stats__grid { grid-template-columns: minmax(0, 1fr); } }
+.wfd-glyph { width: 28px; height: 28px; flex-shrink: 0; }
+.journey--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.journey--icons .journey__num { width: 72px; height: 72px; }
+.journey--icons .journey__num .wfd-glyph { width: 32px; height: 32px; }
+.journey--icons .journey__step h3 { margin-top: 8px; }
+.journey--icons .journey__step:not(:last-child)::after { top: 35px; left: calc(50% + 48px); width: calc(100% - 72px); }
+.journey--icons .journey__step:not(:last-child)::before { top: 31px; left: calc(150% - 36px); }
+.card.wfd-benefit { border-top: 4px solid var(--aged-amber); }
+.wfd-icon { width: 56px; height: 56px; margin-bottom: 4px; border-radius: var(--radius); background: var(--deep-slate); color: var(--amber-pale); display: flex; align-items: center; justify-content: center; }
+.wfd-options { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px; }
+.wfd-option { display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-radius: var(--radius); background: var(--deep-slate); color: var(--amber-light); }
+.wfd-option span { font-size: 1.125rem; font-weight: 600; color: var(--warm-white); }
+.wfd-proof { padding: 32px; }
+.wfd-proof__num { font-size: clamp(2.75rem, 4vw, 3.5rem); font-weight: 500; line-height: 1; color: var(--deep-slate); }
+.wfd-sources { margin-top: 40px; max-width: 100ch; }
+.section-head .wfd-proof-meta { max-width: none; }
+@media (max-width: 980px) {
+  .journey--4 { grid-template-columns: minmax(0, 1fr); }
+  .journey--icons .journey__step { grid-template-columns: 72px minmax(0, 1fr); }
+  .journey--icons .journey__step h3 { margin-top: 23px; }
+  .journey--icons .journey__step:not(:last-child)::after { top: 80px; left: 35px; width: 2px; height: calc(100% - 56px); }
+  .journey--icons .journey__step:not(:last-child)::before { top: calc(100% + 12px); left: 31px; }
+}
