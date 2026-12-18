@@ -1112,9 +1112,9 @@ button.cta-link { font-size: 1rem; font-weight: 600; line-height: inherit; color
 @media (max-width: 760px) { .sg-swatches { grid-template-columns: minmax(0, 1fr); } }
 .sg-swatch { border: 1px solid var(--warm-grey-dark); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
 .sg-swatch__sample { padding: 28px 24px; font-weight: 600; font-size: 1.375rem; line-height: 1.3; }
-.sg-swatch__sample--dark-on-light { background: var(--warm-white); color: var(--deep-slate); }
+.sg-swatch__sample--dark-on-white { background: #FFFFFF; color: var(--deep-slate); } /* pure white on purpose: a slide example, not site styling */
 .sg-swatch__sample--light-on-dark { background: var(--slate-mid); color: var(--warm-white); }
-.sg-swatch__sample--pale-on-light { background: var(--warm-white); color: var(--warm-grey-dark); }
+.sg-swatch__sample--pale-on-white { background: #FFFFFF; color: var(--warm-grey-dark); }
 .sg-swatch__body { padding: 16px 24px; border-top: 1px solid var(--warm-grey-dark); background: var(--warm-white); display: flex; flex-direction: column; gap: 4px; font-size: 0.9375rem; }
 .sg-swatch__body .sg-verdict .mono { font-weight: 500; }
 .sg-tips { list-style: none; margin-bottom: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; }
@@ -1131,6 +1131,7 @@ button.cta-link { font-size: 1rem; font-weight: 600; line-height: inherit; color
 .card.sg-checklist { padding: 12px 32px; }
 .sg-checklist ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
 .sg-checklist li { border-bottom: 1px solid var(--warm-grey); }
+.sg-checklist li:nth-last-child(-n+2) { border-bottom: 0; }
 .sg-checklist label { display: flex; gap: 16px; align-items: flex-start; padding: 14px 0; cursor: pointer; font-size: 1.0625rem; line-height: 1.5; color: var(--deep-slate); }
 .sg-checklist input { width: 22px; height: 22px; margin: 1px 0 0; flex-shrink: 0; accent-color: var(--aged-amber); cursor: pointer; }
-@media (max-width: 760px) { .sg-checklist ul { grid-template-columns: minmax(0, 1fr); } .card.sg-checklist { padding: 8px 20px; } }
+@media (max-width: 760px) { .sg-checklist ul { grid-template-columns: minmax(0, 1fr); } .card.sg-checklist { padding: 8px 20px; } .sg-checklist li:nth-last-child(2) { border-bottom: 1px solid var(--warm-grey); } }
