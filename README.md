@@ -42,6 +42,7 @@ Members-only content (surveys, pulse results, newsletters, and SIG meeting pages
 | `sigs.html` | Special Interest Groups and Leadership Challenge Groups |
 | `cttm.html` | CTTM certification |
 | `workforce-development.html` | Workforce Development Program (not yet linked from the menu or footer) |
+| `speaker-guide.html` | Presentation guide for member speakers, linked from the SIGs and Conferences pages |
 | `about.html` | About us |
 | `board.html` | The board |
 | `awards.html` | Awards |
